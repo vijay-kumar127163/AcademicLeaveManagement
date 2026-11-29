@@ -1,0 +1,4 @@
+@page
+@model LeaveDetailsModel
+<section><h1>Leave Application Details</h1><p class="status">@Model.Status</p><dl>
+<dt>Name</dt><dd>@Model.Name</dd><dt>Role</dt><dd>@Model.Role</dd><dt>From Date</dt><dd>@Model.FromDate</dd><dt>To Date</dt><dd>@Model.ToDate</dd><dt>Total Leave Days</dt><dd>@Model.TotalDays Day(s)</dd><dt>Leave Reason</dt><dd>@Model.LeaveReason</dd><dt>Reason Details</dt><dd>@Model.ReasonDetails</dd></dl><a asp-page="/Index">New application</a></section>

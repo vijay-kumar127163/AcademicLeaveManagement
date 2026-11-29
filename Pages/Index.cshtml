@@ -1,0 +1,12 @@
+@page
+@model IndexModel
+<section><h1>Leave Application</h1>
+@if (Model.ErrorMessage != null) { <p class="error">@Model.ErrorMessage</p> }
+<form method="post"><div asp-validation-summary="All" class="error"></div>
+<label asp-for="Role"></label><select asp-for="Role"><option value="">Select role</option><option>Student</option><option>Faculty</option></select>
+<label asp-for="Name"></label><input asp-for="Name" maxlength="100">
+<label asp-for="FromDate">From Date</label><input asp-for="FromDate" type="date">
+<label asp-for="ToDate">To Date</label><input asp-for="ToDate" type="date">
+<label asp-for="LeaveReason">Leave Reason</label><select asp-for="LeaveReason"><option value="">Select reason</option><option>Personal Leave</option><option>Medical Leave</option><option>Academic Leave</option><option>Other</option></select>
+<label asp-for="ReasonDetails">Reason Details</label><textarea asp-for="ReasonDetails" rows="4"></textarea>
+<label class="check"><input asp-for="RememberMe"> Remember my Name and Role</label><button>Submit Leave</button></form></section>
